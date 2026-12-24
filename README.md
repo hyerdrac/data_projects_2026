@@ -44,7 +44,7 @@ data-science-practice-archive-2026/
 │   ├── 08-telco-churn-ml-modeling/
 │   ├── 09-boston-house-price-regression/
 │   ├── ...
-│   └── 31-asa-dataquest-2026/
+│   └── 31-ASA-Dataquest-2026/
 │
 ├── README.md
 └── LICENSE
@@ -76,14 +76,14 @@ Below is a thematic grouping of all 31 projects in this archive (click any link 
 - [09 – Boston House Price Regression Analysis](./projects/09-boston-house-price-regression/) (`OLS`, `VIF`, `Breusch–Pagan`, `Log-Linear`)
 - [10 – Medical Cost Regression Analysis](./projects/10-medical-cost-regression/) (`R`, `Log-Transform`, `Interaction & Polynomial Terms`)
 - [16 – Paired Hypothesis Testing – Golf Ball Coating Analysis](./projects/16-golf-ball-paired-test/) (`Shapiro–Wilk`, `Wilcoxon Signed-Rank`)
-- [17 – Kruskal-Wallis Analysis on Customer Segments](./projects/17-kruskal-wallis-customer-segments/) (`Levene's Test`, `Kruskal–Wallis`, `Dunn Post-hoc`)
+- [17 – Kruskal-Wallis Analysis on Customer Segments](./projects/17-customer-segments-kruskal-wallis/) (`Levene's Test`, `Kruskal–Wallis`, `Dunn Post-hoc`)
 - [18 – Linear Regression Analysis (R)](./projects/18-linear-regression-r/) (`lm()`, `RMSE/MAE/R²`, `Diagnostics`)
-- [21 – Beyond the Visuals: Hypothesis Testing on Automobile Dataset](./projects/21-automobile-hypothesis-testing/) (`R`, `rstatix`, `External Kaggle`)
-- [24 – A/B Test Evaluation: Revenue & Conversion Analysis](./projects/24-ab-test-revenue-conversion/) (`Zero-Inflation`, `Chi-Square Test`)
+- [21 – Beyond the Visuals: Hypothesis Testing on Automobile Dataset](./projects/21-automobile-data-hypothesis-testing/) (`R`, `rstatix`, `External Kaggle`)
+- [24 – A/B Test Evaluation: Revenue & Conversion Analysis](./projects/24-revenue-conversion-ab-test/) (`Zero-Inflation`, `Chi-Square Test`)
 
 ### ⏱ Econometrics, Simulation & Time Series
 - [15 – Monte Carlo Simulation for Profit & Risk Analysis](./projects/15-monte-carlo-profit-var/) (`10,000 Iterations`, `Value at Risk`)
-- [22 – An Econometric Audit of Delhi's Climate](./projects/22-delhi-climate-econometric-audit/) (`Time Series`, `statsmodels`, `External Kaggle`)
+- [22 – An Econometric Audit of Delhi's Climate](./projects/22-delhis-climate-econometric-analysis/) (`Time Series`, `statsmodels`, `External Kaggle`)
 
 ### 🧹 Data Cleaning & Preparation
 - [06 – Café Sales Data Cleaning Challenge](./projects/06-cafe-sales-data-cleaning/) (`Python`, `pandas`, `Business Logic Imputation`)
@@ -91,21 +91,21 @@ Below is a thematic grouping of all 31 projects in this archive (click any link 
 
 ### 📊 EDA & Data Visualization
 - [01 – AI, ML & Data Science Salaries (2020–2025)](./projects/01-data-science-salaries/) (`Python`, `pandas`, `seaborn`, `matplotlib`)
-- [02 – Churn Analysis & Data Drift](./projects/02-churn-analysis-data-drift/) (`Python`, `EDA`, `Statistics`)
+- [02 – Churn Analysis & Data Drift](./projects/02-churn-analysis-with-data-drift/) (`Python`, `EDA`, `Statistics`)
 - [04 – Exploratory Data Analysis (EDA) with R](./projects/04-diabet-eda-with-r/) (`R`, `ggplot2`, `Correlation Heatmap`)
-- [12 – Student Habits EDA & Data Visualization](./projects/12-student-habits-eda/) (`Python`, `External Kaggle`)
+- [12 – Student Habits EDA & Data Visualization](./projects/12-student-habbits-eda-visualization/) (`Python`, `External Kaggle`)
 - [13 – Top 10 Actor/Actress Appearances in Turkish Shows & Movies](./projects/13-turkish-actors-netflix-analysis/) (`pandas`, `Data Parsing`, `matplotlib`)
 - [19 – Teen Mental Health & Social Media Visualization](./projects/19-teen-mental-health-visualization/) (`R`, `dplyr`, `ggplot2`)
 
 ### 📈 BI Dashboards (Power BI & QlikView)
 - [14 – Video Game Sales Dashboard](./projects/14-video-game-sales-dashboard/) (`Power BI`)
-- [27 – Student Habits Analysis – QlikView Dashboard](./projects/27-student-habits-qlikview/) (`QlikView`, `Internship Portfolio`)
-- [28 – Chocolate Sales Analysis – QlikView Dashboard](./projects/28-chocolate-sales-qlikview/) (`QlikView`, `Internship Portfolio`)
-- [29 – UEFA Champions League 2021/22 – QlikView Dashboard](./projects/29-ucl-2021-22-qlikview/) (`QlikView`, `Internship Portfolio`)
-- [30 – Retail Data Analysis – QlikView Dashboard](./projects/30-retail-data-qlikview/) (`QlikView`, `Internship Portfolio`)
+- [27 – Student Habits Analysis – QlikView Dashboard](./projects/27-student-habits-dashboard/) (`QlikView`, `Internship Portfolio`)
+- [28 – Chocolate Sales Analysis – QlikView Dashboard](./projects/28-chocolate-sales-dashboard/) (`QlikView`, `Internship Portfolio`)
+- [29 – UEFA Champions League 2021/22 – QlikView Dashboard](./projects/29-football-dashboard/) (`QlikView`, `Internship Portfolio`)
+- [30 – Retail Data Analysis – QlikView Dashboard](./projects/30-retail-dashboard/) (`QlikView`, `Internship Portfolio`)
 
 ### 🏆 Data Competitions
-- [31 – ASA DataQuest 2026 – Clustering & Interactive Dashboard App](./projects/31-asa-dataquest-2026/) (`Team Project`, `Clustering`, `Dashboard App`)
+- [31 – ASA DataQuest 2026 – Clustering & Interactive Dashboard App](./projects/31-ASA-Dataquest-2026/) (`Team Project`, `Clustering`, `Dashboard App`)
 
 ---
 
@@ -114,7 +114,7 @@ Below is a thematic grouping of all 31 projects in this archive (click any link 
 | # | Project | Category | Primary Tools | Type | Level |
 |---|---|---|---|---|---|
 | 01 | [AI, ML & Data Science Salaries (2020–2025)](./projects/01-data-science-salaries/) | EDA & Visualization | Python, pandas, seaborn | Local Code | Beginner |
-| 02 | [Churn Analysis & Data Drift](./projects/02-churn-analysis-data-drift/) | EDA / Statistics | Python | Local / External | Intermediate-Advanced |
+| 02 | [Churn Analysis & Data Drift](./projects/02-churn-analysis-with-data-drift/) | EDA / Statistics | Python | Local / External | Intermediate-Advanced |
 | 03 | [OLS – Manual Implementation](./projects/03-ordinary-least-square/) | Statistical Analysis | Python, numpy, pandas | Local Code | Intermediate |
 | 04 | [Exploratory Data Analysis (EDA) with R](./projects/04-diabet-eda-with-r/) | EDA & Visualization | R, ggplot2, Base R | Local Code | Beginner |
 | 05 | [Paired CO₂ Emissions (Wilcoxon Test)](./projects/05-co2-wilcoxon-paired-analysis/) | Hypothesis Testing | Python, scipy, matplotlib | Local Code | Intermediate |
@@ -124,26 +124,26 @@ Below is a thematic grouping of all 31 projects in this archive (click any link 
 | 09 | [Boston House Price Regression](./projects/09-boston-house-price-regression/) | Statistical Analysis | Python, statsmodels | Local Code | Intermediate–Advanced |
 | 10 | [Medical Cost Regression](./projects/10-medical-cost-regression/) | Statistical Analysis | R, caret, ggplot2 | Local Code | Intermediate |
 | 11 | [K-Means Clustering Practice (2D)](./projects/11-kmeans-clustering-practice/) | Machine Learning | R, cluster, ggplot2 | Local Code | Beginner |
-| 12 | [Student Habits EDA & Viz](./projects/12-student-habits-eda/) | EDA & Visualization | Python, seaborn | External (Kaggle) | Beginner |
+| 12 | [Student Habits EDA & Viz](./projects/12-student-habbits-eda-visualization/) | EDA & Visualization | Python, seaborn | External (Kaggle) | Beginner |
 | 13 | [Top 10 Turkish Actors (Netflix)](./projects/13-turkish-actors-netflix-analysis/) | EDA & Visualization | Python, pandas | Local Code | Beginner |
 | 14 | [Video Game Sales Dashboard](./projects/14-video-game-sales-dashboard/) | BI Dashboard | Power BI | Local / External | Beginner |
 | 15 | [Monte Carlo Profit & VaR Simulation](./projects/15-monte-carlo-profit-var/) | Simulation & Risk | Python, numpy | Local Code | Intermediate |
 | 16 | [Golf Ball Coating Paired Test](./projects/16-golf-ball-paired-test/) | Hypothesis Testing | R, rstatix, ggpubr | Local Code | Intermediate |
-| 17 | [Kruskal-Wallis Customer Segments](./projects/17-kruskal-wallis-customer-segments/) | Hypothesis Testing | R, rstatix, dplyr | Local Code | Intermediate |
+| 17 | [Kruskal-Wallis Customer Segments](./projects/17-customer-segments-kruskal-wallis/) | Hypothesis Testing | R, rstatix, dplyr | Local Code | Intermediate |
 | 18 | [Linear Regression Analysis (R)](./projects/18-linear-regression-r/) | Statistical Analysis | R, ggplot2, rstatix | Local Code | Beginner |
 | 19 | [Teen Mental Health Visualization](./projects/19-teen-mental-health-visualization/) | EDA & Visualization | R, ggplot2, dplyr | Local Code | Beginner |
 | 20 | [Gym Members Exercise Classification](./projects/20-gym-members-classification/) | Machine Learning | R, randomForest, pROC | Local Code | Intermediate |
-| 21 | [Automobile Hypothesis Testing](./projects/21-automobile-hypothesis-testing/) | Hypothesis Testing | R, rstatix, tidyverse | External (Kaggle) | Intermediate |
-| 22 | [Econometric Audit of Delhi's Climate](./projects/22-delhi-climate-econometric-audit/) | Econometrics | Python, statsmodels | External (Kaggle) | Intermediate–Advanced |
+| 21 | [Automobile Hypothesis Testing](./projects/21-automobile-data-hypothesis-testing/) | Hypothesis Testing | R, rstatix, tidyverse | External (Kaggle) | Intermediate |
+| 22 | [Econometric Audit of Delhi's Climate](./projects/22-delhis-climate-econometric-analysis/) | Econometrics | Python, statsmodels | External (Kaggle) | Intermediate–Advanced |
 | 23 | [Heart Failure Prediction](./projects/23-heart-failure-prediction/) | Machine Learning | Python, scikit-learn | Local Code | Intermediate–Advanced |
-| 24 | [A/B Test: Revenue & Conversion](./projects/24-ab-test-revenue-conversion/) | Hypothesis Testing | Python, scipy | Local Code | Intermediate–Advanced |
+| 24 | [A/B Test: Revenue & Conversion](./projects/24-revenue-conversion-ab-test/) | Hypothesis Testing | Python, scipy | Local Code | Intermediate–Advanced |
 | 25 | [Diamond Price Prediction](./projects/25-diamond-price-prediction/) | Machine Learning | Python, scikit-learn | Local Code | Intermediate |
 | 26 | [Quakes K-Means Clustering](./projects/26-quakes-kmeans-clustering/) | Machine Learning | Python, scikit-learn | Local Code | Beginner |
-| 27 | [Student Habits – QlikView Dashboard](./projects/27-student-habits-qlikview/) | BI Dashboard | QlikView | External (GitHub) | Beginner |
-| 28 | [Chocolate Sales – QlikView Dashboard](./projects/28-chocolate-sales-qlikview/) | BI Dashboard | QlikView | External (GitHub) | Beginner |
-| 29 | [UCL 2021/22 – QlikView Dashboard](./projects/29-ucl-2021-22-qlikview/) | BI Dashboard | QlikView | External (GitHub) | Beginner |
-| 30 | [Retail Data – QlikView Dashboard](./projects/30-retail-data-qlikview/) | BI Dashboard | QlikView | External (GitHub) | Beginner |
-| 31 | [ASA DataQuest 2026](./projects/31-asa-dataquest-2026/) | Data Competition | Python, Clustering, App | External (GitHub) | Intermediate–Advanced |
+| 27 | [Student Habits – QlikView Dashboard](./projects/27-student-habits-dashboard/) | BI Dashboard | QlikView | External (GitHub) | Beginner |
+| 28 | [Chocolate Sales – QlikView Dashboard](./projects/28-chocolate-sales-dashboard/) | BI Dashboard | QlikView | External (GitHub) | Beginner |
+| 29 | [UCL 2021/22 – QlikView Dashboard](./projects/29-football-dashboard/) | BI Dashboard | QlikView | External (GitHub) | Beginner |
+| 30 | [Retail Data – QlikView Dashboard](./projects/30-retail-dashboard/) | BI Dashboard | QlikView | External (GitHub) | Beginner |
+| 31 | [ASA DataQuest 2026](./projects/31-ASA-Dataquest-2026/) | Data Competition | Python, Clustering, App | External (GitHub) | Intermediate–Advanced |
 
 ---
 
